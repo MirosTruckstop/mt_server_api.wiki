@@ -8,6 +8,8 @@ Name | Required | Type
 --- | --- | ---
 `fields` | optional | string\|array
 `order` | optional  | string
+`limit` | optional  | integer
+`offset` | optional  | integer
 
 ### GET item
 
