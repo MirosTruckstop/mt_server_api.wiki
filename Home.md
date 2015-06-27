@@ -35,7 +35,7 @@ LIKE | like
 
 ## Response header parameters
 
-### GET LIST
+### GET list
 
 Name | Type | Description
 --- | --- | --- | ---
