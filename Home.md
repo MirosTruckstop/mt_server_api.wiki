@@ -1,8 +1,8 @@
 Welcome to the mt_server_api wiki!
 
-### GET list
+## Request  parameters
 
-#### Common parameters
+### GET list
 
 Name | Required | Type | Notation
 --- | --- | --- | ---
@@ -14,9 +14,9 @@ Name | Required | Type | Notation
 
 ### GET item
 
-Name | Required | Type
---- | --- | ---
-`fields` | optional | string\|array
+Name | Required | Type | Notation
+--- | --- | --- | ---
+`fields` | optional | string\|array |\<field name> \| [\<field name>, \<field name>, ...]
 
 ### More
 
@@ -32,3 +32,11 @@ LIKE | like
 <= | less or equal
 > | greater
 >= | greater or equal
+
+## Response header parameters
+
+### GET LIST
+
+Name | Type | Description
+--- | --- | --- | ---
+`X-Total-Count` | integer | Total number of elements
