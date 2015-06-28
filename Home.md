@@ -39,4 +39,11 @@ LIKE | like
 
 Name | Type | Description
 --- | --- | --- | ---
+`Content-Type` | string | Content type (e.g. "application/json")
 `X-Total-Count` | integer | Total number of elements
+
+### GET item
+
+Name | Type | Description
+--- | --- | --- | ---
+`Content-Type` | string | Content type (e.g. "application/json")
