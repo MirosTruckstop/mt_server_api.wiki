@@ -7,7 +7,7 @@ Welcome to the mt_server_api wiki!
 Name | Required | Type | Notation
 --- | --- | --- | ---
 `fields` | optional | string\|array |\<field name> \| [\<field name>, \<field name>, ...]
-`filter` | optional | array | [[\<filter type>](#filter-types), \<field name>, \<value>]
+`filter` | optional | array | [\<field name>, [\<filter type>](#filter-types), \<value>]
 `order` | optional  | string | \<field name>
 `limit` | optional  | integer | \<value>
 `offset` | optional  | integer | \<value>
